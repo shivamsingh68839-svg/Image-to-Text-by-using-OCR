@@ -1,0 +1,9 @@
+transformers
+torch
+torchvision
+torchaudio
+Pillow
+datasets
+evaluate
+accelerate
+sentencepiece

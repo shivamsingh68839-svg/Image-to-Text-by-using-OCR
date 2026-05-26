@@ -1,0 +1,8 @@
+ocr-project/
+├── main.py                 # Inference script
+├── train.py                # Fine-tuning script (optional)
+├── requirements.txt
+├── dataset/                # Your images + labels
+├── notebooks/
+│   └── demo.ipynb
+└── README.md
